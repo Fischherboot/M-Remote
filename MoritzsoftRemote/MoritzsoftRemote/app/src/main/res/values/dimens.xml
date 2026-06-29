@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="gap">14dp</dimen>
+    <dimen name="radius">20dp</dimen>
+    <dimen name="logo_h">58dp</dimen>
+    <dimen name="handle_h">46dp</dimen>
+</resources>

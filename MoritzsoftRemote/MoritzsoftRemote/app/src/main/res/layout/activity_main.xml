@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <!-- ============ HAUPT-UI ============ -->
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:keepScreenOn="true">
+
+        <!-- ==== Topbar: Logo zentriert, Punkt + Zahnrad rechts ==== -->
+        <FrameLayout
+            android:id="@+id/topBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="4dp">
+
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/logo_h"
+                android:layout_gravity="center"
+                android:adjustViewBounds="true"
+                android:scaleType="fitCenter"
+                android:src="@drawable/logo_top"
+                android:contentDescription="@string/cd_logo" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end|center_vertical"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <View
+                    android:id="@+id/dot"
+                    android:layout_width="10dp"
+                    android:layout_height="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/dot" />
+
+                <ImageButton
+                    android:id="@+id/settings"
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:padding="7dp"
+                    android:background="@drawable/bg_icon_btn"
+                    android:src="@drawable/ic_gear"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="@string/cd_settings" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- ==== Trackpad (obere Hälfte) ==== -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="@dimen/gap"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="@dimen/gap">
+
+            <de.moritzsoft.remote.TrackpadView
+                android:id="@+id/trackpad"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_card" />
+
+            <TextView
+                android:id="@+id/hint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:paddingHorizontal="24dp"
+                android:gravity="center"
+                android:lineSpacingExtra="5dp"
+                android:textColor="#5A5A66"
+                android:textSize="12sp"
+                android:text="@string/pad_hint" />
+        </FrameLayout>
+
+        <!-- ==== D-Pad + Enter (untere Hälfte) ==== -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/dpadContainer"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="@dimen/gap">
+
+            <ImageButton
+                android:id="@+id/btnEnter"
+                android:layout_width="88dp"
+                android:layout_height="88dp"
+                android:background="@drawable/bg_enter"
+                android:contentDescription="@string/cd_enter"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <ImageButton
+                android:id="@+id/btnUp"
+                android:layout_width="92dp"
+                android:layout_height="68dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_arrow"
+                android:src="@drawable/ic_arrow"
+                android:scaleType="fitCenter"
+                android:padding="16dp"
+                android:contentDescription="@string/cd_up"
+                app:layout_constraintBottom_toTopOf="@id/btnEnter"
+                app:layout_constraintStart_toStartOf="@id/btnEnter"
+                app:layout_constraintEnd_toEndOf="@id/btnEnter" />
+
+            <ImageButton
+                android:id="@+id/btnDown"
+                android:layout_width="92dp"
+                android:layout_height="68dp"
+                android:layout_marginTop="12dp"
+                android:rotation="180"
+                android:background="@drawable/bg_arrow"
+                android:src="@drawable/ic_arrow"
+                android:scaleType="fitCenter"
+                android:padding="16dp"
+                android:contentDescription="@string/cd_down"
+                app:layout_constraintTop_toBottomOf="@id/btnEnter"
+                app:layout_constraintStart_toStartOf="@id/btnEnter"
+                app:layout_constraintEnd_toEndOf="@id/btnEnter" />
+
+            <ImageButton
+                android:id="@+id/btnLeft"
+                android:layout_width="68dp"
+                android:layout_height="92dp"
+                android:layout_marginEnd="12dp"
+                android:rotation="270"
+                android:background="@drawable/bg_arrow"
+                android:src="@drawable/ic_arrow"
+                android:scaleType="fitCenter"
+                android:padding="16dp"
+                android:contentDescription="@string/cd_left"
+                app:layout_constraintTop_toTopOf="@id/btnEnter"
+                app:layout_constraintBottom_toBottomOf="@id/btnEnter"
+                app:layout_constraintEnd_toStartOf="@id/btnEnter" />
+
+            <ImageButton
+                android:id="@+id/btnRight"
+                android:layout_width="68dp"
+                android:layout_height="92dp"
+                android:layout_marginStart="12dp"
+                android:rotation="90"
+                android:background="@drawable/bg_arrow"
+                android:src="@drawable/ic_arrow"
+                android:scaleType="fitCenter"
+                android:padding="16dp"
+                android:contentDescription="@string/cd_right"
+                app:layout_constraintTop_toTopOf="@id/btnEnter"
+                app:layout_constraintBottom_toBottomOf="@id/btnEnter"
+                app:layout_constraintStart_toEndOf="@id/btnEnter" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- ==== Tastatur-Leiste (ganz unten) ==== -->
+        <FrameLayout
+            android:id="@+id/handle"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/handle_h"
+            android:layout_marginHorizontal="@dimen/gap"
+            android:layout_marginBottom="@dimen/gap"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="@drawable/bg_handle"
+            android:contentDescription="@string/cd_keyboard">
+
+            <View
+                android:id="@+id/handleLine"
+                android:layout_width="46dp"
+                android:layout_height="5dp"
+                android:layout_gravity="center"
+                android:background="@drawable/handle_line" />
+
+            <!-- unsichtbares Eingabefeld, fängt Tastatur-Eingaben ab -->
+            <EditText
+                android:id="@+id/kbCatcher"
+                android:layout_width="1dp"
+                android:layout_height="1dp"
+                android:layout_gravity="bottom|start"
+                android:alpha="0"
+                android:background="@null"
+                android:importantForAutofill="no"
+                android:inputType="textNoSuggestions|textVisiblePassword"
+                android:imeOptions="actionGo|flagNoExtractUi|flagNoFullscreen"
+                android:textColor="@android:color/transparent"
+                android:cursorVisible="false"
+                android:maxLines="1"
+                android:contentDescription="@string/cd_keyboard" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- ============ SETUP-OVERLAY ============ -->
+    <include android:id="@+id/setup" layout="@layout/overlay_setup" />
+
+</FrameLayout>

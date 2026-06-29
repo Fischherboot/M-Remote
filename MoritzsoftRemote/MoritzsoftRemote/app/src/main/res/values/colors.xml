@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Graustufen -->
+    <color name="black">#0C0C0E</color>
+    <color name="bg">#161619</color>          <!-- App-Hintergrund: dunkelgrau -->
+    <color name="surface">#202024</color>      <!-- Trackpad / Leiste: helleres dunkelgrau -->
+    <color name="surface_hi">#2B2B31</color>   <!-- gedrückt / Buttons -->
+    <color name="border">#3A3A42</color>       <!-- hellerer Rand -->
+    <color name="light_grey">#D5D5DD</color>   <!-- Text hell -->
+    <color name="sub_grey">#8B8B97</color>     <!-- Text sekundär -->
+
+    <!-- Lila Akzente -->
+    <color name="purple">#8C52FF</color>
+    <color name="purple_light">#A87BFF</color>
+    <color name="purple_dim">#5E3AAE</color>
+
+    <!-- Status -->
+    <color name="ok">#5BE584</color>
+    <color name="err">#FF6B6B</color>
+
+    <color name="ic_launcher_bg">#000000</color>
+</resources>

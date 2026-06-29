@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Moritzsoft Remote</string>
+
+    <string name="setup_title">Verbinden</string>
+    <string name="setup_sub">Mit deinem Windows-Gerät verbinden</string>
+    <string name="host">Host / IP</string>
+    <string name="port">Port</string>
+    <string name="api_key">API-Key</string>
+    <string name="sensitivity">Empfindlichkeit</string>
+    <string name="connect">Verbinden</string>
+    <string name="save">Speichern</string>
+    <string name="cancel">Abbrechen</string>
+
+    <string name="status_connected">Verbunden</string>
+    <string name="status_disconnected">Getrennt</string>
+    <string name="status_connecting">Verbinde…</string>
+    <string name="status_authfail">Falscher API-Key</string>
+    <string name="status_hostmissing">Host fehlt</string>
+
+    <string name="cd_settings">Einstellungen</string>
+    <string name="cd_logo">Moritzsoft</string>
+    <string name="cd_up">Hoch</string>
+    <string name="cd_down">Runter</string>
+    <string name="cd_left">Links</string>
+    <string name="cd_right">Rechts</string>
+    <string name="cd_enter">Enter</string>
+    <string name="cd_keyboard">Tastatur öffnen</string>
+
+    <string name="pad_hint">1 Finger ziehen = Maus · tippen = Linksklick\n2 Finger tippen = Rechtsklick · 2 Finger ziehen = Scroll\n3 Finger tippen = Mittelklick · doppeltippen + halten = ziehen</string>
+
+    <string name="copyright">Moritzsoft ©</string>
+</resources>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/setupOverlay"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E6101013"
+    android:clickable="true"
+    android:focusable="true"
+    android:visibility="gone">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        android:paddingHorizontal="22dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:minHeight="0dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxWidth="420dp"
+                android:background="@drawable/bg_panel"
+                android:orientation="vertical"
+                android:padding="26dp">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:layout_gravity="center"
+                    android:layout_marginBottom="4dp"
+                    android:adjustViewBounds="true"
+                    android:src="@drawable/logo_top"
+                    android:contentDescription="@string/cd_logo" />
+
+                <TextView
+                    android:id="@+id/setupTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="@string/setup_title"
+                    android:textColor="@color/purple_light"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="14dp"
+                    android:gravity="center"
+                    android:text="@string/setup_sub"
+                    android:textColor="@color/sub_grey"
+                    android:textSize="12sp" />
+
+                <TextView style="@style/SetupLabel" android:text="@string/host" />
+                <EditText
+                    android:id="@+id/inHost"
+                    style="@style/SetupInput"
+                    android:hint="192.168.1.50"
+                    android:inputType="text"
+                    android:digits="0123456789.:abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-" />
+
+                <TextView style="@style/SetupLabel" android:text="@string/port" />
+                <EditText
+                    android:id="@+id/inPort"
+                    style="@style/SetupInput"
+                    android:hint="8765"
+                    android:inputType="number" />
+
+                <TextView style="@style/SetupLabel" android:text="@string/api_key" />
+                <EditText
+                    android:id="@+id/inKey"
+                    style="@style/SetupInput"
+                    android:hint="dein-api-key"
+                    android:inputType="textNoSuggestions|textVisiblePassword" />
+
+                <TextView
+                    style="@style/SetupLabel"
+                    android:id="@+id/sensLabel"
+                    android:text="@string/sensitivity" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/inSens"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="0.5"
+                    android:valueTo="3.0"
+                    android:stepSize="0.1"
+                    android:value="1.3"
+                    app:thumbColor="@color/purple"
+                    app:trackColorActive="@color/purple"
+                    app:trackColorInactive="@color/surface_hi"
+                    xmlns:app="http://schemas.android.com/apk/res-auto" />
+
+                <TextView
+                    android:id="@+id/btnConnect"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="14dp"
+                    android:background="@drawable/bg_btn_purple"
+                    android:gravity="center"
+                    android:text="@string/connect"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <TextView
+                    android:id="@+id/setupStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:minHeight="18dp"
+                    android:gravity="center"
+                    android:textColor="@color/sub_grey"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:gravity="center"
+                    android:text="@string/copyright"
+                    android:textColor="@color/sub_grey"
+                    android:textSize="11sp"
+                    android:alpha="0.7" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>
