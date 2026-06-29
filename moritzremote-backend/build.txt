@@ -1,0 +1,8 @@
+conda create -n moritzremote python=3.11 -y
+conda activate moritzremote
+pip install websockets pynput pystray pillow pyinstaller
+
+pyinstaller --noconfirm --onefile --windowed --name MoritzRemote ^
+    --hidden-import pynput.keyboard._win32 ^
+    --hidden-import pynput.mouse._win32 ^
+    --hidden-import pystray._win32 moritz_remote.py
